@@ -5,7 +5,7 @@ A top-down collecting game developed for the FXMedia Unity Developer Intern (And
 ## 🚀 Features (Core & Bonus Included)
 - **Tap-to-Move Navigation:** Fluid movement using AI NavMesh.
 - **Dynamic Obstacle Avoidance:** Player automatically paths around barriers.
-- **Scoring System:** 3 different item types yielding different point values (Sphere = 10, Cylinder = 20, Cube = 30).
+- **Scoring System:** 3 different item types yielding different point values (Sphere = 10, Cylinder = 25, Cube = 50).
 - **Juicy Feedback:** Particle effects and sound effects trigger upon item collection.
 - **Combo Momentum System:** A countdown multiplier that increases score gain but demands faster collection.
 - **Randomized Spawner:** Infinite item spawning within designated arena bounds.
